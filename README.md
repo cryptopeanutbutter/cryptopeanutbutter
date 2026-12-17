@@ -16,7 +16,7 @@
 <!-- ====== INTRO ====== -->
 ## ☥ about
 
-> **Privacy-based developer.** I build what I feel like serves somewhat of a purpose either in the moment or for later on — from the terminal, on Arch Linux.
+> **Privacy-based developer.** I build what I feel like serves somewhat of a purpose either in the moment or for later on.
 
 <!-- ====== SKILLS ====== -->
 ## ⚔ what i do
