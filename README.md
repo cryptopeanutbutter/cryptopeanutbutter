@@ -76,6 +76,19 @@ class Me(Developer):
   <img alt="contribution snake eating my activity graph" src="https://raw.githubusercontent.com/cryptopeanutbutter/cryptopeanutbutter/output/snake.svg"/>
 </picture>
 
+<br/>
+
+<img alt="contribution snake (animated gif)" src="https://raw.githubusercontent.com/cryptopeanutbutter/cryptopeanutbutter/output/snake.gif" width="100%"/>
+
+</div>
+
+<!-- ====== QUOTE ====== -->
+## 💭 words to build by
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="dev quote"/>
+
 </div>
 
 <!-- ====== ACTIVITY ====== -->
