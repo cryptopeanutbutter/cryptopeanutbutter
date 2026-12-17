@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" font-family="Fira Code, monospace">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b0707"/>
+      <stop offset="35%" stop-color="#6e1709"/>
+      <stop offset="65%" stop-color="#b5401a"/>
+      <stop offset="100%" stop-color="#e2a24a"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2b35a"/>
+      <stop offset="100%" stop-color="#9c5e18"/>
+    </linearGradient>
+    <linearGradient id="pyrLit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0cf84"/>
+      <stop offset="100%" stop-color="#c88f32"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffdf9e"/>
+      <stop offset="50%" stop-color="#e8a24a"/>
+      <stop offset="100%" stop-color="#a52a0a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe7a8"/>
+      <stop offset="45%" stop-color="#ffb347"/>
+      <stop offset="100%" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="below"><rect x="0" y="232" width="1200" height="88"/></clipPath>
+  </defs>
+
+  <!-- sky -->
+  <rect width="1200" height="320" fill="url(#sky)"/>
+
+  <!-- sun with soft pulse -->
+  <g>
+    <circle cx="600" cy="196" r="120" fill="url(#sun)">
+      <animate attributeName="r" values="116;126;116" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="196" r="46" fill="#ffd27a"/>
+  </g>
+
+  <!-- birds: dark silhouettes crossing the sky, wings flapping -->
+  <g fill="none" stroke="#2a0b06" stroke-width="2.2" stroke-linecap="round">
+    <g transform="translate(-60,70)">
+      <path d="M-11 0 Q-5 6 0 0 Q5 6 11 0">
+        <animate attributeName="d" values="M-11 0 Q-5 6 0 0 Q5 6 11 0;M-11 0 Q-5 -7 0 0 Q5 -7 11 0;M-11 0 Q-5 6 0 0 Q5 6 11 0" dur="0.6s" repeatCount="indefinite"/>
+      </path>
+      <animateTransform attributeName="transform" type="translate" values="-60 70;1260 48" dur="19s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(-60,96)">
+      <path d="M-9 0 Q-4 5 0 0 Q4 5 9 0">
+        <animate attributeName="d" values="M-9 0 Q-4 5 0 0 Q4 5 9 0;M-9 0 Q-4 -6 0 0 Q4 -6 9 0;M-9 0 Q-4 5 0 0 Q4 5 9 0" dur="0.55s" repeatCount="indefinite"/>
+      </path>
+      <animateTransform attributeName="transform" type="translate" values="-60 96;1260 70" dur="17s" begin="-4s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(-60,54)">
+      <path d="M-8 0 Q-4 5 0 0 Q4 5 8 0">
+        <animate attributeName="d" values="M-8 0 Q-4 5 0 0 Q4 5 8 0;M-8 0 Q-4 -6 0 0 Q4 -6 8 0;M-8 0 Q-4 5 0 0 Q4 5 8 0" dur="0.65s" repeatCount="indefinite"/>
+      </path>
+      <animateTransform attributeName="transform" type="translate" values="-60 54;1260 86" dur="23s" begin="-10s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(-60,84)">
+      <path d="M-7 0 Q-3 4 0 0 Q3 4 7 0">
+        <animate attributeName="d" values="M-7 0 Q-3 4 0 0 Q3 4 7 0;M-7 0 Q-3 -5 0 0 Q3 -5 7 0;M-7 0 Q-3 4 0 0 Q3 4 7 0" dur="0.5s" repeatCount="indefinite"/>
+      </path>
+      <animateTransform attributeName="transform" type="translate" values="-60 84;1260 60" dur="21s" begin="-14s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- title -->
+  <text x="600" y="92" text-anchor="middle" font-size="76" font-weight="700" letter-spacing="10" fill="url(#title)" stroke="#2b0707" stroke-width="1.2">PHARAOH
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="6s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- pyramids (lit face + shadowed right face) -->
+  <!-- small left -->
+  <polygon points="210,160 150,232 270,232" fill="url(#pyrLit)"/>
+  <polygon points="210,160 270,232 210,232" fill="#8a5a1e" opacity="0.55"/>
+  <!-- big center -->
+  <polygon points="470,112 330,232 610,232" fill="url(#pyrLit)"/>
+  <polygon points="470,112 610,232 470,232" fill="#7d5017" opacity="0.6"/>
+  <!-- medium right -->
+  <polygon points="760,140 650,232 870,232" fill="url(#pyrLit)"/>
+  <polygon points="760,140 870,232 760,232" fill="#845419" opacity="0.58"/>
+
+  <!-- sand ground -->
+  <rect x="0" y="230" width="1200" height="90" fill="url(#sand)"/>
+  <path d="M0,246 Q300,230 600,244 T1200,242 V320 H0 Z" fill="#b5731a" opacity="0.5"/>
+
+  <!-- blowing sand streaks -->
+  <g clip-path="url(#below)" fill="#f3d79a">
+    <ellipse cx="0" cy="252" rx="22" ry="1.3" opacity="0.5"><animateTransform attributeName="transform" type="translate" values="-80 0;1280 -6" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.6;0" dur="6s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="0" cy="268" rx="30" ry="1.6" opacity="0.4"><animateTransform attributeName="transform" type="translate" values="-120 0;1300 8" dur="8s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.5;0" dur="8s" begin="-2s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="0" cy="284" rx="18" ry="1.1" opacity="0.5"><animateTransform attributeName="transform" type="translate" values="-60 0;1280 -4" dur="5s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.55;0" dur="5s" begin="-1s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="0" cy="300" rx="26" ry="1.4" opacity="0.4"><animateTransform attributeName="transform" type="translate" values="-100 0;1300 6" dur="7s" begin="-3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.5;0" dur="7s" begin="-3s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="0" cy="258" rx="16" ry="1" opacity="0.45"><animateTransform attributeName="transform" type="translate" values="-50 0;1280 -8" dur="4.5s" begin="-2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.5;0" dur="4.5s" begin="-2.5s" repeatCount="indefinite"/></ellipse>
+  </g>
+
+  <!-- palm trees: trunk + swaying crown -->
+  <!-- left palm -->
+  <g>
+    <path d="M118,320 C114,278 124,250 131,218 L139,219 C133,251 126,279 130,320 Z" fill="#6b4318"/>
+    <g transform="translate(135,219)">
+      <g fill="#3f8a2e">
+        <path d="M0,0 Q-34,-16 -66,-8 Q-36,-2 0,2 Z"/>
+        <path d="M0,0 Q-24,-34 -52,-40 Q-20,-18 0,2 Z"/>
+        <path d="M0,0 Q4,-40 -6,-70 Q-8,-30 0,2 Z"/>
+        <path d="M0,0 Q28,-34 56,-42 Q24,-16 0,2 Z"/>
+        <path d="M0,0 Q36,-14 68,-6 Q36,-1 0,2 Z"/>
+      </g>
+      <circle r="4" cy="-2" fill="#7a4a1a"/>
+      <animateTransform attributeName="transform" type="rotate" values="-3.5 0 0;3.5 0 0;-3.5 0 0" dur="5s" additive="sum" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <!-- right palm (bigger, foreground) -->
+  <g>
+    <path d="M1062,320 C1058,272 1070,238 1079,198 L1090,199 C1082,239 1074,273 1078,320 Z" fill="#5f3b14"/>
+    <g transform="translate(1084,199)">
+      <g fill="#357a27">
+        <path d="M0,0 Q-42,-20 -82,-10 Q-44,-2 0,3 Z"/>
+        <path d="M0,0 Q-30,-42 -64,-50 Q-26,-22 0,3 Z"/>
+        <path d="M0,0 Q5,-50 -8,-86 Q-10,-38 0,3 Z"/>
+        <path d="M0,0 Q34,-42 70,-52 Q30,-20 0,3 Z"/>
+        <path d="M0,0 Q44,-18 84,-8 Q44,-1 0,3 Z"/>
+      </g>
+      <circle r="5" cy="-2" fill="#774619"/>
+      <animateTransform attributeName="transform" type="rotate" values="3 0 0;-3 0 0;3 0 0" dur="4.3s" additive="sum" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>

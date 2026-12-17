@@ -1,7 +1,9 @@
-<!-- ====== HEADER ====== -->
+<!-- ====== HERO ====== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a0000,45:a52a0a,100:d9a441&height=200&section=header&text=PHARAOH&fontSize=70&fontColor=f5e6c8&animation=fadeIn&fontAlignY=38&desc=privacy-based%20developer%20%C2%B7%20security%20%C2%B7%20reverse%20engineering&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://raw.githubusercontent.com/cryptopeanutbutter/cryptopeanutbutter/main/assets/desert.svg" width="100%" alt="PHARAOH — animated desert: pyramids, blowing sand, swaying palms, birds"/>
+
+<br/>
 
 <a href="https://github.com/cryptopeanutbutter?tab=followers">
   <img src="https://img.shields.io/github/followers/cryptopeanutbutter?label=Followers&style=for-the-badge&color=a52a0a&labelColor=1a0a0a&logo=github" alt="followers"/>
@@ -48,23 +50,6 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
-
-<!-- ====== SNAKE ====== -->
-## 🐍 feed the snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cryptopeanutbutter/cryptopeanutbutter/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cryptopeanutbutter/cryptopeanutbutter/output/snake.svg"/>
-  <img alt="contribution snake eating my activity graph" src="https://raw.githubusercontent.com/cryptopeanutbutter/cryptopeanutbutter/output/snake.svg"/>
-</picture>
-
-<br/>
-
-<img alt="contribution snake (animated gif)" src="https://raw.githubusercontent.com/cryptopeanutbutter/cryptopeanutbutter/output/snake.gif" width="100%"/>
-
-</div>
 
 <div align="center">
 
